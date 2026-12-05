@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/index.wasm",
+      "destination": "https://momothe1best.github.io/grass-game/index.wasm"
+    }
+  ]
+}
